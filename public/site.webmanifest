@@ -1,0 +1,27 @@
+{
+  "name": "BinByte Engineering",
+  "short_name": "BinByte",
+  "description": "Custom software development, fintech integrations, and growth systems for African businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1F15",
+  "theme_color": "#0D1F15",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+import Link from "next/link";
+import SectionLabel from "@/components/ui/SectionLabel";
+
+export default function SaasHero() {
+  return (
+    <section className="relative overflow-hidden bg-background">
+      <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-12 pt-16 pb-20">
+
+        {/* Eyebrow */}
+        <SectionLabel>Services / SaaS Development</SectionLabel>
+
+        {/* Headline */}
+        <h1
+          className="mt-5 mb-6 font-display font-bold text-bb-dark-bg leading-none"
+          style={{ fontSize: "clamp(36px, 6vw, 80px)", letterSpacing: "-0.04em", maxWidth: "22ch" }}
+        >
+          Build SaaS That{" "}
+          <span className="text-bb-forest">Actually Scales.</span>
+        </h1>
+
+        {/* Body */}
+        <p className="font-mono text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
+          End-to-end multi-tenant SaaS platform development. We own the full stack —
+          from data model design to pixel-perfect UI — and we ship production-grade from day one.
+        </p>
+
+        {/* CTAs */}
+        <div className="flex flex-wrap items-center gap-5 mb-20">
+          <Link
+            href="/contact"
+            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
+          >
+            Start Your Project
+          </Link>
+          <Link
+            href="#saas-services"
+            className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+            style={{ color: "var(--bb-forest)", textDecoration: "underline", textUnderlineOffset: "4px" }}
+          >
+            WHAT WE BUILD
+            <span
+              className="flex h-6 w-6 items-center justify-center rounded-full"
+              style={{ backgroundColor: "var(--bb-forest)", color: "var(--bb-mint)" }}
+            >
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                <path d="M2 5h6M5 2l3 3-3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </span>
+          </Link>
+        </div>
+
+        {/* Tagline */}
+        <p
+          className="font-mono text-xs tracking-widest uppercase mb-14"
+          style={{ color: "var(--bb-forest)", opacity: 0.55 }}
+        >
+          Delivering production software across East Africa since 2020
+        </p>
+
+        {/* Stats */}
+        <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-4">
+          {[
+            { num: "50+",   label: "Tenants Supported"       },
+            { num: "99.9%", label: "Uptime SLA"              },
+            { num: "4+",    label: "Years in Production"     },
+            { num: "1",     label: "Team. Full Stack."       },
+          ].map((s) => (
+            <div key={s.label}>
+              <div
+                className="font-display font-bold text-bb-dark-bg leading-none"
+                style={{ fontSize: "clamp(36px, 5vw, 72px)", letterSpacing: "-0.04em" }}
+              >
+                {s.num}
+              </div>
+              <div
+                className="font-mono text-label tracking-widest uppercase mt-2"
+                style={{ color: "var(--bb-forest)", opacity: 0.6 }}
+              >
+                {s.label}
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
