@@ -50,17 +50,17 @@ export default function FintechUseCases() {
                 key={uc.title}
                 className="flex flex-col rounded-2xl border-2 border-dark-surface bg-bb-mint p-6"
               >
-                <h3 className="font-mono text-sm font-semibold text-bb-dark-bg leading-snug mb-2">
+                <h3 className="font-sans text-sm font-semibold text-bb-dark-bg leading-snug mb-2">
                   {uc.title}
                 </h3>
-                <p className="font-mono text-xs text-bb-dark-bg/55 leading-relaxed mb-4">
+                <p className="font-sans text-xs text-bb-dark-bg/55 leading-relaxed mb-4">
                   {uc.description}
                 </p>
                 <div className="mt-auto flex flex-wrap gap-2">
                   {uc.tags.map((t) => (
                     <span
                       key={t}
-                      className="rounded-full border-2 border-dark-surface px-3 py-0.5 font-mono text-[10px] text-bb-forest"
+                      className="rounded-full border-2 border-dark-surface px-3 py-0.5 font-sans text-[10px] text-bb-forest"
                     >
                       {t}
                     </span>

@@ -19,7 +19,7 @@ export default function FintechCTA() {
             Ready to Integrate African Payments?
           </h2>
 
-          <p className="font-mono text-sm text-bb-dark-bg/55 leading-relaxed max-w-lg mb-10">
+          <p className="font-sans text-sm text-bb-dark-bg/55 leading-relaxed max-w-lg mb-10">
             Whether you&apos;re building M-PESA billing from scratch or migrating a broken
             integration — we&apos;ve done this before and we&apos;ll get it right.
           </p>
@@ -27,13 +27,13 @@ export default function FintechCTA() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
+              className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
             >
               Discuss Your Integration
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+              className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
               style={{ color: "var(--bb-forest)", textDecoration: "underline", textUnderlineOffset: "4px" }}
             >
               ← BACK TO ALL SERVICES

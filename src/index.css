@@ -1,5 +1,10 @@
-/* BB-102: Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap');
+/* BB-102: Cabinet Grotesk — local variable font */
+@font-face {
+  font-family: 'Cabinet Grotesk';
+  src: url('/fonts/CabinetGrotesk_Complete/Fonts/WEB/fonts/CabinetGrotesk-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
 
 /* BB-102: Tailwind base */
 @tailwind base;
@@ -8,8 +13,8 @@
 
 /* BB-102: CSS custom properties — font families */
 :root {
-  --font-sans: 'Inter', sans-serif;
-  --font-display: 'Outfit', sans-serif;
+  --font-sans: 'Cabinet Grotesk', sans-serif;
+  --font-display: 'Cabinet Grotesk', sans-serif;
 }
 
 /* BB-102: Global body */

@@ -32,14 +32,14 @@ export function ProductCard({
           <div className="p-8 lg:p-12">
             <div className="flex items-center gap-3 mb-6">
               <ProductStatusBadge status={status} />
-              <span className="text-label font-mono font-medium tracking-wider uppercase text-bb-fern border border-bb-fern/30 px-2.5 py-1 rounded-full">
+              <span className="text-label font-sans font-medium tracking-wider uppercase text-bb-fern border border-bb-fern/30 px-2.5 py-1 rounded-full">
                 {category}
               </span>
             </div>
-            <h3 className="font-mono font-bold text-bb-mint text-3xl mb-2">{name}</h3>
-            <p className="font-mono text-bb-fern text-sm mb-4 tracking-wide">{tagline}</p>
-            <p className="font-mono text-bb-sage-mid text-sm leading-relaxed mb-8">{description}</p>
-            <span className="inline-flex items-center gap-2 text-bb-fern font-mono text-sm font-medium group-hover:gap-3 transition-all">
+            <h3 className="font-sans font-bold text-bb-mint text-3xl mb-2">{name}</h3>
+            <p className="font-sans text-bb-fern text-sm mb-4 tracking-wide">{tagline}</p>
+            <p className="font-sans text-bb-sage-mid text-sm leading-relaxed mb-8">{description}</p>
+            <span className="inline-flex items-center gap-2 text-bb-fern font-sans text-sm font-medium group-hover:gap-3 transition-all">
               VIEW PRODUCT →
             </span>
           </div>
@@ -52,11 +52,11 @@ export function ProductCard({
                   <span className="w-3 h-3 rounded-full bg-bb-charcoal" />
                   <span className="w-3 h-3 rounded-full bg-bb-charcoal" />
                   <span className="w-3 h-3 rounded-full bg-bb-forest" />
-                  <span className="font-mono text-[10px] text-bb-fern ml-2 tracking-wider">
+                  <span className="font-sans text-[10px] text-bb-fern ml-2 tracking-wider">
                     trato.binbyte.co.ke
                   </span>
                 </div>
-                <div className="p-5 space-y-3 font-mono text-label">
+                <div className="p-5 space-y-3 font-sans text-label">
                   <div className="flex justify-between">
                     <span className="text-bb-fern">Today's Revenue</span>
                     <span className="text-bb-mint font-semibold">KES 84,230</span>
@@ -90,14 +90,14 @@ export function ProductCard({
     >
       <div className="flex items-start justify-between mb-4">
         <ProductStatusBadge status={status} />
-        <span className="text-[10px] font-mono font-medium tracking-wider uppercase text-bb-fern border border-bb-fern/20 px-2 py-0.5 rounded-full">
+        <span className="text-[10px] font-sans font-medium tracking-wider uppercase text-bb-fern border border-bb-fern/20 px-2 py-0.5 rounded-full">
           {category}
         </span>
       </div>
-      <h3 className="font-mono font-bold text-bb-mint text-xl mb-1">{name}</h3>
-      <p className="font-mono text-bb-fern text-xs mb-3 tracking-wide">{tagline}</p>
-      <p className="font-mono text-bb-sage-mid text-sm leading-relaxed flex-1">{description}</p>
-      <div className="mt-6 flex items-center gap-2 text-bb-fern font-mono text-xs font-medium group-hover:gap-3 transition-all">
+      <h3 className="font-sans font-bold text-bb-mint text-xl mb-1">{name}</h3>
+      <p className="font-sans text-bb-fern text-xs mb-3 tracking-wide">{tagline}</p>
+      <p className="font-sans text-bb-sage-mid text-sm leading-relaxed flex-1">{description}</p>
+      <div className="mt-6 flex items-center gap-2 text-bb-fern font-sans text-xs font-medium group-hover:gap-3 transition-all">
         LEARN MORE →
       </div>
     </Link>

@@ -32,13 +32,13 @@ export function ProductFeatures({
         <div className="mb-14">
           {eyebrow && <SectionLabel className="mb-4 block">{eyebrow}</SectionLabel>}
           <h2
-            className="font-mono font-bold text-bb-mint mb-4 leading-tight"
+            className="font-sans font-bold text-bb-mint mb-4 leading-tight"
             style={{ fontSize: 'clamp(28px, 4vw, 48px)' }}
           >
             {title}
           </h2>
           {description && (
-            <p className="text-bb-sage-mid text-base leading-relaxed max-w-2xl font-mono">
+            <p className="text-bb-sage-mid text-base leading-relaxed max-w-2xl font-sans">
               {description}
             </p>
           )}
@@ -55,10 +55,10 @@ export function ProductFeatures({
               }`}
             >
               <div className="text-2xl mb-4">{feature.icon}</div>
-              <h3 className="font-mono font-semibold text-bb-mint text-base mb-2">
+              <h3 className="font-sans font-semibold text-bb-mint text-base mb-2">
                 {feature.title}
               </h3>
-              <p className="font-mono text-bb-sage-mid text-sm leading-relaxed">
+              <p className="font-sans text-bb-sage-mid text-sm leading-relaxed">
                 {feature.description}
               </p>
             </div>

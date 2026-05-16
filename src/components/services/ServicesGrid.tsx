@@ -77,13 +77,13 @@ export default function ServicesGrid() {
     >
       <div className="mx-auto max-w-7xl px-6">
         <p
-          className="font-mono text-[11px] tracking-[0.25em] uppercase mb-4"
+          className="font-sans text-[11px] tracking-[0.25em] uppercase mb-4"
           style={{ color: "var(--bb-fern)" }}
         >
           What We Do
         </p>
         <h2
-          className="font-mono font-bold mb-16"
+          className="font-sans font-bold mb-16"
           style={{ fontSize: "clamp(28px, 4vw, 48px)", color: "var(--bb-mint)" }}
         >
           End-to-End Delivery. One Studio.
@@ -98,7 +98,7 @@ export default function ServicesGrid() {
             >
               {/* Number */}
               <span
-                className="shrink-0 font-mono text-sm font-bold"
+                className="shrink-0 font-sans text-sm font-bold"
                 style={{ color: service.accent, minWidth: "32px" }}
               >
                 {service.num}
@@ -108,14 +108,14 @@ export default function ServicesGrid() {
               <div className="flex-1">
                 <div className="flex flex-wrap items-center gap-3 mb-3">
                   <h3
-                    className="font-mono font-bold text-lg transition-colors group-hover:text-[var(--bb-fern)]"
+                    className="font-sans font-bold text-lg transition-colors group-hover:text-[var(--bb-fern)]"
                     style={{ color: "var(--bb-mint)" }}
                   >
                     {service.title}
                   </h3>
                   {service.highlight && (
                     <span
-                      className="rounded-full px-2 py-0.5 font-mono text-[10px] font-bold tracking-widest uppercase"
+                      className="rounded-full px-2 py-0.5 font-sans text-[10px] font-bold tracking-widest uppercase"
                       style={{ backgroundColor: "var(--bb-amber)", color: "var(--bb-dark-bg)" }}
                     >
                       Growth
@@ -123,7 +123,7 @@ export default function ServicesGrid() {
                   )}
                 </div>
                 <p
-                  className="font-mono text-sm leading-relaxed mb-4 max-w-2xl"
+                  className="font-sans text-sm leading-relaxed mb-4 max-w-2xl"
                   style={{ color: "var(--bb-sage-mid)" }}
                 >
                   {service.description}
@@ -132,7 +132,7 @@ export default function ServicesGrid() {
                   {service.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full border px-3 py-1 font-mono text-[11px]"
+                      className="rounded-full border px-3 py-1 font-sans text-[11px]"
                       style={{
                         borderColor: "var(--bb-dark-border)",
                         color: "var(--bb-dark-border)",
@@ -146,7 +146,7 @@ export default function ServicesGrid() {
 
               {/* Arrow */}
               <span
-                className="hidden shrink-0 font-mono text-sm transition-all group-hover:translate-x-1 md:block"
+                className="hidden shrink-0 font-sans text-sm transition-all group-hover:translate-x-1 md:block"
                 style={{ color: "var(--bb-dark-border)" }}
               >
                 Explore →

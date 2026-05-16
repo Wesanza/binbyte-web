@@ -89,7 +89,7 @@ export function ContactInfo() {
           {SERVICES_OFFERED.map((s) => (
             <span
               key={s}
-              className="rounded-full border border-bb-dark-border px-3 py-1 font-mono text-xs text-bb-sage-mid"
+              className="rounded-full border border-bb-dark-border px-3 py-1 font-sans text-xs text-bb-sage-mid"
             >
               {s}
             </span>
@@ -128,7 +128,7 @@ function ContactDetail({
         {icon}
       </span>
       <div>
-        <p className="font-mono text-[10px] tracking-widest uppercase text-bb-sage-mid/60">{label}</p>
+        <p className="font-sans text-[10px] tracking-widest uppercase text-bb-sage-mid/60">{label}</p>
         {href ? (
           <a href={href} className="text-sm text-bb-mint transition-colors hover:text-bb-fern">
             {value}

@@ -39,7 +39,7 @@ export default function AnnouncementBar() {
 
         {/* Eyebrow — hidden below sm */}
         <span
-          className="hidden sm:block font-mono text-[10px] font-semibold tracking-widest uppercase"
+          className="hidden sm:block font-sans text-[10px] font-semibold tracking-widest uppercase"
           style={{ color: "var(--bb-deep-forest)", opacity: 0.6 }}
         >
           {EYEBROW}
@@ -54,7 +54,7 @@ export default function AnnouncementBar() {
 
         {/* Message */}
         <p
-          className="font-mono text-label font-medium tracking-wide text-center sm:text-left"
+          className="font-sans text-label font-medium tracking-wide text-center sm:text-left"
           style={{ color: "var(--bb-dark-bg)" }}
         >
           {MESSAGE}
@@ -63,7 +63,7 @@ export default function AnnouncementBar() {
         {/* CTA */}
         <Link
           href={CTA_HREF}
-          className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[10px] font-semibold tracking-widest uppercase transition-all duration-150 shrink-0"
+          className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-sans text-[10px] font-semibold tracking-widest uppercase transition-all duration-150 shrink-0"
           style={{
             border: "1.5px solid var(--bb-deep-forest)",
             color: "var(--bb-deep-forest)",

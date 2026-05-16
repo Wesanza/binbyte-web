@@ -16,7 +16,7 @@ export default function FintechHero() {
           <span className="text-bb-forest">Work for Africa.</span>
         </h1>
 
-        <p className="font-mono text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
+        <p className="font-sans text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
           M-PESA Daraja, Africa&apos;s Talking, subscription billing, and reconciliation systems
           engineered for the realities of East African business infrastructure.
         </p>
@@ -24,13 +24,13 @@ export default function FintechHero() {
         <div className="flex flex-wrap items-center gap-5 mb-14">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
+            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
           >
             Discuss Your Integration
           </Link>
           <Link
             href="#fintech-services"
-            className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+            className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
             style={{ color: "var(--bb-forest)", textDecoration: "underline", textUnderlineOffset: "4px" }}
           >
             WHAT WE INTEGRATE
@@ -51,7 +51,7 @@ export default function FintechHero() {
             (badge) => (
               <span
                 key={badge}
-                className="rounded-full border-2 border-dark-surface px-4 py-1.5 font-mono text-xs text-bb-forest bg-bb-mint"
+                className="rounded-full border-2 border-dark-surface px-4 py-1.5 font-sans text-xs text-bb-forest bg-bb-mint"
               >
                 {badge}
               </span>
@@ -60,7 +60,7 @@ export default function FintechHero() {
         </div>
 
         <p
-          className="font-mono text-xs tracking-widest uppercase"
+          className="font-sans text-xs tracking-widest uppercase"
           style={{ color: "var(--bb-forest)", opacity: 0.55 }}
         >
           Delivering production software across East Africa since 2020

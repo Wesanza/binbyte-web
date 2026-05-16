@@ -1,0 +1,296 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <!-- Modern gradient with tech feel -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#132B1C;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#132B1C;stop-opacity:0"/>
+      <stop offset="100%" style="stop-color:#132B1C;stop-opacity:0"/>
+    </linearGradient>
+    
+    <!-- Accent gradient for highlights -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6EA77C;stop-opacity:0"/>
+      <stop offset="100%" style="stop-color:#6EA77C;stop-opacity:0"/>
+    </linearGradient>
+    
+    <!-- Soft glow effect -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Professional shadow -->
+    <filter id="modernShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.1"/>
+    </filter>
+    
+    <!-- Text shadow for readability -->
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- Main container with rounded corners -->
+  <rect x="4" y="4" width="72" height="72" rx="18" fill="url(#primaryGradient)" filter="url(#modernShadow)" class="main-container"/>
+  
+  <!-- Subtle tech pattern overlay -->
+  <g opacity="0.08" class="tech-pattern">
+    <!-- Circuit-like lines -->
+    <path d="M15,20 L25,20 L25,30 L35,30" stroke="white" stroke-width="1" fill="none"/>
+    <path d="M45,30 L55,30 L55,20 L65,20" stroke="white" stroke-width="1" fill="none"/>
+    <path d="M15,50 L25,50 L25,60 L35,60" stroke="white" stroke-width="1" fill="none"/>
+    <path d="M45,60 L55,60 L55,50 L65,50" stroke="white" stroke-width="1" fill="none"/>
+    <!-- Small connection nodes -->
+    <circle cx="25" cy="20" r="1.5" fill="white"/>
+    <circle cx="25" cy="30" r="1.5" fill="white"/>
+    <circle cx="55" cy="20" r="1.5" fill="white"/>
+    <circle cx="55" cy="30" r="1.5" fill="white"/>
+  </g>
+  
+  <!-- First B - Clean, readable design -->
+  <g fill="white" class="letter-b first-b">
+    <!-- Main vertical bar -->
+    <rect x="18" y="22" width="4" height="28" rx="2"/>
+    
+    <!-- Top horizontal bar -->
+    <rect x="18" y="22" width="16" height="4" rx="2"/>
+    
+    <!-- Middle horizontal bar -->
+    <rect x="18" y="36" width="14" height="4" rx="2"/>
+    
+    <!-- Bottom horizontal bar -->
+    <rect x="18" y="46" width="16" height="4" rx="2"/>
+    
+    <!-- Top right vertical section -->
+    <rect x="30" y="26" width="4" height="10" rx="2"/>
+    
+    <!-- Bottom right vertical section -->
+    <rect x="30" y="40" width="4" height="6" rx="2"/>
+    
+    <!-- Digital accent dots -->
+    <circle cx="36" cy="28" r="1" fill="rgba(16, 185, 129, 0.15)"/>
+    <circle cx="36" cy="42" r="1" fill="rgba(16, 185, 129, 0.15)"/>
+  </g>
+  
+  <!-- Second B - Slightly offset for depth -->
+  <g fill="rgba(255,255,255,0.9)" class="letter-b second-b">
+    <!-- Main vertical bar -->
+    <rect x="42" y="22" width="4" height="28" rx="2"/>
+    
+    <!-- Top horizontal bar -->
+    <rect x="42" y="22" width="16" height="4" rx="2"/>
+    
+    <!-- Middle horizontal bar -->
+    <rect x="42" y="36" width="14" height="4" rx="2"/>
+    
+    <!-- Bottom horizontal bar -->
+    <rect x="42" y="46" width="16" height="4" rx="2"/>
+    
+    <!-- Top right vertical section -->
+    <rect x="54" y="26" width="4" height="10" rx="2"/>
+    
+    <!-- Bottom right vertical section -->
+    <rect x="54" y="40" width="4" height="6" rx="2"/>
+    
+    <!-- Digital accent dots -->
+    <circle cx="60" cy="28" r="1" fill="rgba(16, 185, 129, 0.15)"/>
+    <circle cx="60" cy="42" r="1" fill="rgba(16, 185, 129, 0.15)"/>
+  </g>
+  
+  <!-- Connection element between letters -->
+  <rect x="36" y="37" width="8" height="2" fill="rgba(255,255,255,0.4)" rx="1" class="connector"/>
+  
+  <!-- Brand name with better positioning -->
+  <text x="40" y="58" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" fill="rgba(255,255,255,0.9)" text-anchor="middle" filter="url(#textShadow)" class="brand-name">BinByte</text>
+  
+  <!-- Status indicator (tech companies love these) -->
+  <g class="status-indicator">
+    <circle cx="68" cy="12" r="3" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="68" cy="12" r="2" fill="rgba(16, 185, 129, 0.15)" class="status-dot"/>
+  </g>
+  
+  <!-- Corner accent for modern feel -->
+  <rect x="8" y="8" width="6" height="2" rx="1" fill="rgba(255,255,255,0.3)" class="corner-accent"/>
+  <rect x="8" y="8" width="2" height="6" rx="1" fill="rgba(255,255,255,0.3)" class="corner-accent"/>
+  
+  <style>
+    <![CDATA[
+    /* Main container hover effects */
+    .main-container {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    svg:hover .main-container {
+      filter: url(#modernShadow) brightness(1.02);
+    }
+    
+    /* Letter hover effects */
+    .letter-b {
+      transition: all 0.3s ease;
+      transform-origin: center;
+    }
+    
+    svg:hover .first-b {
+      fill: rgba(255,255,255,1);
+    }
+    
+    svg:hover .second-b {
+      fill: rgba(255,255,255,1);
+    }
+    
+    /* Tech pattern subtle animation */
+    .tech-pattern {
+      transition: opacity 0.4s ease;
+    }
+    
+    svg:hover .tech-pattern {
+      opacity: 0.12;
+    }
+    
+    /* Brand name enhancement on hover */
+    .brand-name {
+      transition: all 0.3s ease;
+    }
+    
+    svg:hover .brand-name {
+      fill: rgba(255,255,255,1);
+    }
+    
+    /* Connector hover effect */
+    .connector {
+      transition: all 0.3s ease;
+    }
+    
+    svg:hover .connector {
+      fill: rgba(255,255,255,0.5);
+    }
+    
+    /* Corner accents subtle animation */
+    .corner-accent {
+      transition: opacity 0.3s ease;
+    }
+    
+    svg:hover .corner-accent {
+      opacity: 0.4;
+    }
+    
+    /* Responsive design - scales with container */
+    svg {
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+    }
+    
+    /* Responsive typography - scales beautifully */
+    .brand-name {
+      font-size: clamp(5px, 2.5vw, 8px);
+      letter-spacing: clamp(0.3px, 0.1vw, 0.5px);
+    }
+    
+    /* Extra small devices (phones, 320px and down) */
+    @media screen and (max-width: 320px) {
+      .brand-name {
+        font-size: 6px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+      }
+    }
+    
+    /* Small devices (landscape phones, 321px to 480px) */
+    @media screen and (min-width: 321px) and (max-width: 480px) {
+      .brand-name {
+        font-size: 7px;
+        font-weight: 700;
+        letter-spacing: 0.6px;
+      }
+    }
+    
+    /* Medium devices (tablets, 481px to 768px) */
+    @media screen and (min-width: 481px) and (max-width: 768px) {
+      .brand-name {
+        font-size: 8px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+    }
+    
+    /* Large devices (desktops, 769px to 1024px) */
+    @media screen and (min-width: 769px) and (max-width: 1024px) {
+      .brand-name {
+        font-size: 8px;
+        font-weight: 600;
+        letter-spacing: 0.4px;
+      }
+    }
+    
+    /* Extra large devices (large desktops, 1025px and up) */
+    @media screen and (min-width: 1025px) {
+      .brand-name {
+        font-size: 9px;
+        font-weight: 500;
+        letter-spacing: 0.3px;
+      }
+    }
+    
+    /* High DPI displays */
+    @media screen and (-webkit-min-device-pixel-ratio: 2), 
+           screen and (min-resolution: 192dpi) {
+      .brand-name {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    }
+    
+    /* Print styles */
+    @media print {
+      svg {
+        width: 80px;
+        height: 80px;
+      }
+      
+      .tech-pattern {
+        opacity: 0.03;
+      }
+    }
+    
+    /* Reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+    
+    /* High contrast mode support */
+    @media (prefers-contrast: high) {
+      .brand-name {
+        fill: white;
+        font-weight: 700;
+      }
+      
+      .letter-b {
+        fill: white;
+      }
+    }
+    
+    /* Container queries for when SVG is used in different contexts */
+    @container (max-width: 50px) {
+      .brand-name {
+        font-size: 4px;
+        font-weight: 800;
+      }
+    }
+    
+    @container (min-width: 100px) {
+      .brand-name {
+        font-size: 10px;
+        font-weight: 400;
+      }
+    }
+    ]]>
+  </style>
+</svg>

@@ -50,7 +50,7 @@ export function ProductHero({
             </div>
 
             <h1
-              className="font-mono font-bold text-bb-mint mb-6 leading-[1.1]"
+              className="font-sans font-bold text-bb-mint mb-6 leading-[1.1]"
               style={{ fontSize: 'clamp(32px, 5vw, 56px)' }}
             >
               {titleAccent ? (
@@ -63,7 +63,7 @@ export function ProductHero({
               )}
             </h1>
 
-            <p className="text-bb-sage-mid text-lg leading-relaxed mb-8 max-w-xl font-mono">
+            <p className="text-bb-sage-mid text-lg leading-relaxed mb-8 max-w-xl font-sans">
               {description}
             </p>
 
@@ -72,7 +72,7 @@ export function ProductHero({
                 {tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-3 py-1 rounded-full text-label font-mono font-medium tracking-wider uppercase border border-bb-dark-border text-bb-fern"
+                    className="px-3 py-1 rounded-full text-label font-sans font-medium tracking-wider uppercase border border-bb-dark-border text-bb-fern"
                   >
                     {tag}
                   </span>

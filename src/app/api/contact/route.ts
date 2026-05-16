@@ -1,78 +1,119 @@
 import { NextRequest, NextResponse } from 'next/server';
 
+/**
+ * app/api/contact/route.ts
+ *
+ * Acts as a proxy between the Next.js frontend and the Django comms API.
+ * The form POSTs here (camelCase), we remap to snake_case and forward to Django.
+ * Django handles persistence + email notifications (Epic 4).
+ *
+ * Set in binbyte-web/.env.local:
+ *   COMMS_API_URL=http://localhost:8000        ← dev
+ *   COMMS_API_URL=https://api.binbyte.co.ke   ← production
+ *
+ * COMMS_API_URL is server-only (no NEXT_PUBLIC_) — never exposed to the browser.
+ */
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { fullName, email, company, projectType, budgetRange, description, howDidYouHear } =
-      body;
+    const {
+      fullName,
+      email,
+      company,
+      projectType,
+      budgetRange,
+      description,
+      howHeard,
+      // legacy field name support
+      howDidYouHear,
+    } = body;
 
-    // Basic validation
+    // ── Basic validation ────────────────────────────────────────────────────
     if (!fullName || !email || !description) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return NextResponse.json({ error: 'Invalid email address' }, { status: 400 });
     }
 
-    const RESEND_API_KEY = process.env.RESEND_API_KEY;
+    // ── Remap camelCase → snake_case for Django ─────────────────────────────
+    const djangoPayload = {
+      full_name:    fullName,
+      email:        email,
+      company:      company      ?? '',
+      project_type: projectType  ?? '',
+      budget_range: budgetRange  ?? '',
+      description:  description,
+      how_heard:    howHeard ?? howDidYouHear ?? '',
+    };
 
-    if (!RESEND_API_KEY) {
-      // Dev mode: log and return success
-      console.log('[ContactForm] Submission received (no Resend key configured):');
-      console.log({ fullName, email, company, projectType, budgetRange, description, howDidYouHear });
+    // ── Dev mode — no Django URL configured ─────────────────────────────────
+    const COMMS_API_URL = process.env.COMMS_API_URL;
+
+    if (!COMMS_API_URL) {
+      console.warn('[route.ts] COMMS_API_URL not set — logging submission locally.');
+      console.log('[ContactForm] Payload that would be sent to Django:', djangoPayload);
       return NextResponse.json({ success: true, dev: true });
     }
 
-    const emailBody = `
-New inquiry from BinByte.co.ke
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━
-CONTACT DETAILS
-━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Name:          ${fullName}
-Email:         ${email}
-Company:       ${company || 'Not provided'}
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━
-PROJECT DETAILS
-━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Project Type:  ${projectType || 'Not specified'}
-Budget Range:  ${budgetRange || 'Not specified'}
-Referral:      ${howDidYouHear || 'Not specified'}
-
-Description:
-${description}
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Submitted via binbyte.co.ke/contact
-    `.trim();
-
-    const resendResponse = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${RESEND_API_KEY}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        from: 'BinByte Website <noreply@binbyte.co.ke>',
-        to: ['hello@binbyte.co.ke'],
-        reply_to: email,
-        subject: `New Inquiry: ${projectType || 'General'} — ${fullName}`,
-        text: emailBody,
-      }),
+    // ── Forward to Django ────────────────────────────────────────────────────
+    const djangoRes = await fetch(`${COMMS_API_URL}/api/contacts/inquiries/`, {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify(djangoPayload),
     });
 
-    if (!resendResponse.ok) {
-      const error = await resendResponse.text();
-      console.error('[ContactForm] Resend error:', error);
-      return NextResponse.json({ error: 'Failed to send email' }, { status: 500 });
+    // ── Django validation errors (400) ───────────────────────────────────────
+    if (djangoRes.status === 400) {
+      const djangoErrors = await djangoRes.json();
+      console.warn('[route.ts] Django validation errors:', djangoErrors);
+
+      // Remap snake_case error keys back to camelCase for the frontend
+      const DJANGO_TO_CAMEL: Record<string, string> = {
+        full_name:    'fullName',
+        email:        'email',
+        company:      'company',
+        project_type: 'projectType',
+        budget_range: 'budgetRange',
+        description:  'description',
+        how_heard:    'howHeard',
+      };
+
+      const remapped: Record<string, string> = {};
+      for (const [key, messages] of Object.entries(djangoErrors)) {
+        const camelKey = DJANGO_TO_CAMEL[key] ?? key;
+        remapped[camelKey] = Array.isArray(messages)
+          ? (messages as string[])[0]
+          : (messages as string);
+      }
+
+      return NextResponse.json({ error: 'Validation failed', errors: remapped }, { status: 400 });
     }
 
-    return NextResponse.json({ success: true });
+    // ── Rate limited ─────────────────────────────────────────────────────────
+    if (djangoRes.status === 429) {
+      return NextResponse.json(
+        { error: 'Too many submissions. Please wait a moment and try again.' },
+        { status: 429 },
+      );
+    }
+
+    // ── Any other Django error ───────────────────────────────────────────────
+    if (!djangoRes.ok) {
+      console.error(`[route.ts] Django API error: ${djangoRes.status}`);
+      return NextResponse.json({ error: 'Failed to submit inquiry' }, { status: 500 });
+    }
+
+    // ── Success ──────────────────────────────────────────────────────────────
+    const result = await djangoRes.json();
+    console.log(`[route.ts] Inquiry created: ${result.id}`);
+
+    return NextResponse.json({ success: true, id: result.id });
+
   } catch (err) {
-    console.error('[ContactForm] Unexpected error:', err);
+    console.error('[route.ts] Unexpected error:', err);
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
 }

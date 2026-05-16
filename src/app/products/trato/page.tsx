@@ -33,7 +33,7 @@ export default function TratoPage() {
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-12 pt-16 pb-20">
 
           <div className="mb-4 flex items-center gap-3">
-            <span className="font-mono text-xs text-bb-dark-bg/40">
+            <span className="font-sans text-xs text-bb-dark-bg/40">
               5+ business locations · East Africa
             </span>
           </div>
@@ -52,7 +52,7 @@ export default function TratoPage() {
             {product.tagline}
           </p>
 
-          <p className="font-mono text-sm text-bb-charcoal leading-relaxed max-w-lg mb-10">
+          <p className="font-sans text-sm text-bb-charcoal leading-relaxed max-w-lg mb-10">
             {product.description}
           </p>
 
@@ -62,7 +62,7 @@ export default function TratoPage() {
             </Button>
             
              <a href="/contact"
-              className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+              className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
               style={{ color: "var(--bb-forest)", textDecoration: "underline", textUnderlineOffset: "4px" }}
             >
               CONTACT SALES
@@ -79,7 +79,7 @@ export default function TratoPage() {
               <a href="http://trato.binbyte.co.ke/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+              className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
               style={{ color: "var(--bb-forest)", opacity: 0.5 }}
             >
               VIEW LIVE PRODUCT ↗
@@ -98,7 +98,7 @@ export default function TratoPage() {
               {product.features.map((f) => (
                 <span
                   key={f}
-                  className="rounded-full border-2 border-dark-surface bg-bb-mint px-4 py-1.5 font-mono text-xs text-bb-dark-bg/70"
+                  className="rounded-full border-2 border-dark-surface bg-bb-mint px-4 py-1.5 font-sans text-xs text-bb-dark-bg/70"
                 >
                   {f}
                 </span>
@@ -118,7 +118,7 @@ export default function TratoPage() {
               {product?.builtFor?.map((b) => (
                 <span
                   key={b}
-                  className="rounded-full border-2 border-dark-surface bg-bb-mint px-4 py-1.5 font-mono text-xs text-bb-forest"
+                  className="rounded-full border-2 border-dark-surface bg-bb-mint px-4 py-1.5 font-sans text-xs text-bb-forest"
                 >
                   {b}
                 </span>

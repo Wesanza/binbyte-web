@@ -53,7 +53,7 @@ function StatItem({ stat, delay }: { stat: { value: string; label: string }; del
   return (
     <div
       ref={ref}
-      className="flex flex-col items-start text-left"
+      className="flex flex-col items-start text-left px-4 sm:px-0"
       style={{
         opacity: visible ? 1 : 0,
         transform: visible ? "translateY(0)" : "translateY(22px)",
@@ -64,7 +64,7 @@ function StatItem({ stat, delay }: { stat: { value: string; label: string }; del
       <span
         className="font-display text-bb-dark-bg tabular-nums"
         style={{
-          fontSize: "clamp(2.2rem, 8vw, 5.5rem)",
+          fontSize: "clamp(1.8rem, 6vw, 5.5rem)",
           fontWeight: 800,
           letterSpacing: "-0.04em",
           lineHeight: 1,
@@ -75,7 +75,11 @@ function StatItem({ stat, delay }: { stat: { value: string; label: string }; del
       </span>
       <span
         className="text-bb-sage-mid uppercase leading-snug"
-        style={{ fontSize: "clamp(0.58rem, 1.8vw, 0.68rem)", fontWeight: 700, letterSpacing: "0.1em",  }}
+        style={{
+          fontSize: "clamp(0.55rem, 1.6vw, 0.68rem)",
+          fontWeight: 700,
+          letterSpacing: "0.1em",
+        }}
       >
         {stat.label}
       </span>
@@ -86,7 +90,7 @@ function StatItem({ stat, delay }: { stat: { value: string; label: string }; del
 export default function StatsBar() {
   return (
     <section
-      className="bg-bb-mint py-12 sm:py-14  bg-background"
+      className="bg-background py-10 sm:py-14"
       style={{
         backgroundImage: `repeating-linear-gradient(
           -45deg,
@@ -97,8 +101,8 @@ export default function StatsBar() {
         )`,
       }}
     >
-      <div className="relative z-10 max-w-7xl mx-auto">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4 sm:gap-x-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-x-8">
           {STATS.map((stat, i) => (
             <StatItem key={stat.label} stat={stat} delay={i * 100} />
           ))}

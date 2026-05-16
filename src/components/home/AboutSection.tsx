@@ -52,7 +52,7 @@ export default function AboutSection() {
           {/* Left — light panel */}
           <div className="bg-bb-mint px-10 py-12 flex flex-col justify-between">
             <div>
-              <span className="text-label font-mono font-medium tracking-[3px] uppercase text-bb-forest mb-4 block">
+              <span className="text-label font-sans font-medium tracking-[3px] uppercase text-bb-forest mb-4 block">
                 Who We Are
               </span>
               <h2
@@ -76,7 +76,7 @@ export default function AboutSection() {
 
             <Link
               href="/about"
-              className="mt-8 self-start font-mono text-sm font-medium tracking-wider uppercase text-bb-forest border-b border-bb-forest/40 pb-0.5 hover:text-bb-deep-forest hover:border-bb-deep-forest transition-colors"
+              className="mt-8 self-start font-sans text-sm font-medium tracking-wider uppercase text-bb-forest border-b border-bb-forest/40 pb-0.5 hover:text-bb-deep-forest hover:border-bb-deep-forest transition-colors"
             >
               Learn More About Us →
             </Link>
@@ -94,20 +94,20 @@ export default function AboutSection() {
             />
             <div className="relative z-10 w-full">
               <div
-                className="font-mono font-bold text-bb-forest/30 select-none mb-4"
+                className="font-sans font-bold text-bb-forest/30 select-none mb-4"
                 style={{ fontSize: '80px', lineHeight: '1', fontStyle: 'normal' }}
               >
                 &ldquo;
               </div>
               <blockquote
-                className="font-mono italic text-bb-mint leading-relaxed mb-6"
+                className="font-sans italic text-bb-mint leading-relaxed mb-6"
                 style={{ fontSize: 'clamp(16px, 1.6vw, 22px)' }}
               >
                 We do not just write code, we understand the infrastructure, payment systems, and
                 operational realities of doing business in Africa.
               </blockquote>
               <div className="border-t border-bb-dark-border pt-5 flex items-center gap-3">
-                <span className="font-mono text-bb-sage-mid text-label tracking-wider uppercase">
+                <span className="font-sans text-bb-sage-mid text-label tracking-wider uppercase">
                   BinByte Engineering, Nairobi
                 </span>
               </div>

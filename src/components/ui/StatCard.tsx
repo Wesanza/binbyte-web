@@ -17,9 +17,9 @@ export default function StatCard({ value, label, sublabel, className = "" }: Sta
       >
         {value}
       </span>
-      <span className="font-mono text-xs text-bb-sage-mid leading-snug">{label}</span>
+      <span className="font-sans text-xs text-bb-sage-mid leading-snug">{label}</span>
       {sublabel && (
-        <span className="font-mono text-[11px] text-bb-dark-border">{sublabel}</span>
+        <span className="font-sans text-[11px] text-bb-dark-border">{sublabel}</span>
       )}
     </div>
   );

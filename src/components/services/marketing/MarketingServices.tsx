@@ -89,12 +89,12 @@ export default function MarketingServices() {
                   </div>
 
                   {/* Title */}
-                  <h3 className="mb-2 font-mono text-sm font-semibold leading-snug text-bb-dark-bg">
+                  <h3 className="mb-2 font-sans text-sm font-semibold leading-snug text-bb-dark-bg">
                     {svc.title}
                   </h3>
 
                   {/* Description */}
-                  <p className="font-mono text-xs text-bb-dark-bg/55 leading-relaxed mb-4">
+                  <p className="font-sans text-xs text-bb-dark-bg/55 leading-relaxed mb-4">
                     {svc.description}
                   </p>
 
@@ -103,7 +103,7 @@ export default function MarketingServices() {
                     {svc.deliverables.map((d) => (
                       <span
                         key={d}
-                        className="rounded-full border-2 border-dark-surface px-3 py-0.5 font-mono text-[10px] text-bb-dark-bg/40"
+                        className="rounded-full border-2 border-dark-surface px-3 py-0.5 font-sans text-[10px] text-bb-dark-bg/40"
                       >
                         {d}
                       </span>
@@ -115,7 +115,7 @@ export default function MarketingServices() {
           </div>
 
           <div className="mt-3 flex items-center px-2 py-3 border-t border-bb-dark-bg/10">
-            <p className="font-mono text-xs text-bb-dark-bg/40 tracking-wide">
+            <p className="font-sans text-xs text-bb-dark-bg/40 tracking-wide">
               All services are tailored for East African markets — not copy-pasted from a Western playbook.
             </p>
           </div>

@@ -64,7 +64,7 @@ export default function ServicesProcess() {
           {/* Left — sticky intro */}
           <div className="lg:sticky lg:top-32 lg:self-start">
             <p
-              className="font-mono text-label tracking-[0.25em] uppercase mb-4"
+              className="font-sans text-label tracking-[0.25em] uppercase mb-4"
               style={{ color: "var(--bb-forest)", opacity: 0.7 }}
             >
               How We Work
@@ -76,7 +76,7 @@ export default function ServicesProcess() {
               From Brief to Shipped.{" "}
               <span className="text-bb-forest">No Surprises.</span>
             </h2>
-            <p className="font-mono text-sm leading-relaxed text-bb-charcoal">
+            <p className="font-sans text-sm leading-relaxed text-bb-charcoal">
               A structured process that respects your time, your money, and your users.
             </p>
           </div>
@@ -94,7 +94,7 @@ export default function ServicesProcess() {
                 <div key={step.num} className="relative flex gap-8 pb-12 last:pb-0">
                   {/* Circle */}
                   <div
-                    className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 font-mono text-xs font-bold"
+                    className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 font-sans text-xs font-bold"
                     style={{
                       backgroundColor: "var(--bb-background)",
                       borderColor: "var(--bb-forest)",
@@ -108,7 +108,7 @@ export default function ServicesProcess() {
                   <div className="pt-1.5">
                     <div className="flex items-center gap-3 mb-2">
                       <span
-                        className="font-mono text-[10px] tracking-widest uppercase"
+                        className="font-sans text-[10px] tracking-widest uppercase"
                         style={{ color: "var(--bb-forest)", opacity: 0.4 }}
                       >
                         {step.num}
@@ -120,7 +120,7 @@ export default function ServicesProcess() {
                         {step.title}
                       </h3>
                     </div>
-                    <p className="font-mono text-sm leading-relaxed text-bb-charcoal max-w-lg">
+                    <p className="font-sans text-sm leading-relaxed text-bb-charcoal max-w-lg">
                       {step.description}
                     </p>
                   </div>

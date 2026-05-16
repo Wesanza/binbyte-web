@@ -32,7 +32,7 @@ export default function Badge({ variant = "default", dot, children, className = 
   const showDot = dot ?? (variant === "live" || variant === "dev");
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-mono text-label font-medium leading-none ${VARIANTS[variant]} ${className}`}
+      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-sans text-label font-medium leading-none ${VARIANTS[variant]} ${className}`}
     >
       {showDot && (
         <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${DOT_COLORS[variant]}`} />

@@ -16,7 +16,7 @@ export default function MarketingHero() {
           <span style={{ color: "var(--bb-amber)" }}>Not Just Your Codebase.</span>
         </h1>
 
-        <p className="font-mono text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
+        <p className="font-sans text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
           We build the product AND grow it. One partner, full stack — from technical SEO to
           paid ads to social media, all tailored for East African markets.
         </p>
@@ -24,14 +24,14 @@ export default function MarketingHero() {
         <div className="flex flex-wrap items-center gap-5 mb-14">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full transition-colors hover:opacity-90"
+            className="inline-flex items-center justify-center font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full transition-colors hover:opacity-90"
             style={{ backgroundColor: "var(--bb-amber)", color: "var(--bb-dark-bg)" }}
           >
             Discuss Your Growth
           </Link>
           <Link
             href="#marketing-services"
-            className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+            className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
             style={{ color: "var(--bb-amber)", textDecoration: "underline", textUnderlineOffset: "4px" }}
           >
             WHAT&apos;S INCLUDED
@@ -52,13 +52,13 @@ export default function MarketingHero() {
           style={{ backgroundColor: "rgba(232,160,32,0.06)", borderColor: "var(--bb-amber)" }}
         >
          
-          <span className="font-mono text-sm text-bb-dark-bg/70">
+          <span className="font-sans text-sm text-bb-dark-bg/70">
             We don&apos;t just write code — we understand African market dynamics, consumer behaviour, and growth levers.
           </span>
         </div>
 
         <p
-          className="font-mono text-xs tracking-widest uppercase"
+          className="font-sans text-xs tracking-widest uppercase"
           style={{ color: "var(--bb-amber)", opacity: 0.55 }}
         >
           Delivering production software across East Africa since 2020

@@ -137,7 +137,7 @@ export default function ProcessSection() {
                         }`}
                       >
                         <span
-                          className={`font-mono text-[10px] font-bold transition-colors ${
+                          className={`font-sans text-[10px] font-bold transition-colors ${
                             activeStep === i ? 'text-bb-mint' : 'text-bb-sage-mid'
                           }`}
                         >
@@ -153,14 +153,14 @@ export default function ProcessSection() {
                       }`}
                     >
                       <h3
-                        className={`font-mono font-semibold text-lg mb-2 transition-colors duration-200 ${
+                        className={`font-sans font-semibold text-lg mb-2 transition-colors duration-200 ${
                           activeStep === i ? 'text-white' : 'text-bb-mint'
                         }`}
                       >
                         {step.title}
                       </h3>
                       <p
-                        className={`font-mono text-sm leading-relaxed max-w-xl transition-colors duration-200 ${
+                        className={`font-sans text-sm leading-relaxed max-w-xl transition-colors duration-200 ${
                           activeStep === i ? 'text-bb-sage-mid' : 'text-bb-sage-mid/50'
                         }`}
                       >

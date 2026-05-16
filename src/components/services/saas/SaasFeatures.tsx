@@ -54,17 +54,17 @@ export default function SaasFeatures() {
                   </div>
 
                   {/* Number */}
-                  <span className="mb-1 font-mono text-[10px] text-bb-dark-bg/25 tracking-widest">
+                  <span className="mb-1 font-sans text-[10px] text-bb-dark-bg/25 tracking-widest">
                     {f.num}
                   </span>
 
                   {/* Title */}
-                  <h3 className="mb-2 font-mono text-sm font-semibold leading-snug text-bb-dark-bg">
+                  <h3 className="mb-2 font-sans text-sm font-semibold leading-snug text-bb-dark-bg">
                     {f.title}
                   </h3>
 
                   {/* Description */}
-                  <p className="font-mono text-xs text-bb-dark-bg/55 leading-relaxed">
+                  <p className="font-sans text-xs text-bb-dark-bg/55 leading-relaxed">
                     {f.description}
                   </p>
                 </div>
@@ -74,7 +74,7 @@ export default function SaasFeatures() {
 
           {/* Tray footer */}
           <div className="mt-3 flex items-center px-2 py-3 border-t border-bb-dark-bg/10">
-            <p className="font-mono text-xs text-bb-dark-bg/40 tracking-wide">
+            <p className="font-sans text-xs text-bb-dark-bg/40 tracking-wide">
               Every feature is production-ready — not a prototype, not a proof-of-concept.
             </p>
           </div>

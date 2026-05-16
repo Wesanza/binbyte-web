@@ -22,10 +22,10 @@ function FeatureTray({ badge, sub, features }: { badge: string; sub: string; fea
     >
       {/* Tray header */}
       <div className="flex items-center gap-3 px-2 py-3 mb-1">
-        <span className="rounded-full bg-bb-dark-bg text-bb-mint font-mono text-xs font-semibold tracking-widest uppercase px-4 py-1.5">
+        <span className="rounded-full bg-bb-dark-bg text-bb-mint font-sans text-xs font-semibold tracking-widest uppercase px-4 py-1.5">
           {badge}
         </span>
-        <span className="font-mono text-[10px] tracking-widest uppercase text-bb-dark-bg/30">
+        <span className="font-sans text-[10px] tracking-widest uppercase text-bb-dark-bg/30">
           {sub}
         </span>
       </div>
@@ -37,10 +37,10 @@ function FeatureTray({ badge, sub, features }: { badge: string; sub: string; fea
             key={f.title}
             className="flex flex-col rounded-2xl border-2 border-dark-surface bg-bb-mint p-5"
           >
-            <h3 className="font-mono text-sm font-semibold text-bb-dark-bg leading-snug mb-2">
+            <h3 className="font-sans text-sm font-semibold text-bb-dark-bg leading-snug mb-2">
               {f.title}
             </h3>
-            <p className="font-mono text-xs text-bb-dark-bg/55 leading-relaxed">
+            <p className="font-sans text-xs text-bb-dark-bg/55 leading-relaxed">
               {f.description}
             </p>
           </div>

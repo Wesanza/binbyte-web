@@ -19,7 +19,7 @@ export default function SaasHero() {
         </h1>
 
         {/* Body */}
-        <p className="font-mono text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
+        <p className="font-sans text-bb-charcoal text-sm leading-relaxed max-w-lg mb-10">
           End-to-end multi-tenant SaaS platform development. We own the full stack —
           from data model design to pixel-perfect UI — and we ship production-grade from day one.
         </p>
@@ -28,13 +28,13 @@ export default function SaasHero() {
         <div className="flex flex-wrap items-center gap-5 mb-20">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
+            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
           >
             Start Your Project
           </Link>
           <Link
             href="#saas-services"
-            className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+            className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
             style={{ color: "var(--bb-forest)", textDecoration: "underline", textUnderlineOffset: "4px" }}
           >
             WHAT WE BUILD
@@ -51,7 +51,7 @@ export default function SaasHero() {
 
         {/* Tagline */}
         <p
-          className="font-mono text-xs tracking-widest uppercase mb-14"
+          className="font-sans text-xs tracking-widest uppercase mb-14"
           style={{ color: "var(--bb-forest)", opacity: 0.55 }}
         >
           Delivering production software across East Africa since 2020
@@ -73,7 +73,7 @@ export default function SaasHero() {
                 {s.num}
               </div>
               <div
-                className="font-mono text-label tracking-widest uppercase mt-2"
+                className="font-sans text-label tracking-widest uppercase mt-2"
                 style={{ color: "var(--bb-forest)", opacity: 0.6 }}
               >
                 {s.label}

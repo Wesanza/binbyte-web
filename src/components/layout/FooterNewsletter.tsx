@@ -15,12 +15,12 @@ export default function FooterNewsletter() {
 
   return (
     <div>
-      <p className="font-mono text-label tracking-widest uppercase mb-3"
+      <p className="font-sans text-label tracking-widest uppercase mb-3"
         style={{ color: "var(--bb-fern)" }}>
         Stay Updated
       </p>
       {submitted ? (
-        <p className="font-mono text-sm" style={{ color: "var(--bb-fern)" }}>
+        <p className="font-sans text-sm" style={{ color: "var(--bb-fern)" }}>
           ✓ You&apos;re on the list.
         </p>
       ) : (
@@ -31,7 +31,7 @@ export default function FooterNewsletter() {
             value={email}
             onChange={e => setEmail(e.target.value)}
             placeholder="your@company.com"
-            className="flex-1 rounded-full px-4 py-2.5 font-mono text-sm outline-none transition-all"
+            className="flex-1 rounded-full px-4 py-2.5 font-sans text-sm outline-none transition-all"
             style={{
               backgroundColor: "var(--bb-dark-bg)",
               border:          "1px solid var(--bb-dark-border)",
@@ -42,7 +42,7 @@ export default function FooterNewsletter() {
           />
           <button
             type="submit"
-            className="rounded-full px-5 py-2.5 font-mono text-sm font-medium transition-colors"
+            className="rounded-full px-5 py-2.5 font-sans text-sm font-medium transition-colors"
             style={{ backgroundColor: "var(--bb-forest)", color: "var(--bb-mint)" }}
             onMouseEnter={e => (e.currentTarget.style.backgroundColor = "var(--bb-deep-forest)")}
             onMouseLeave={e => (e.currentTarget.style.backgroundColor = "var(--bb-forest)")}

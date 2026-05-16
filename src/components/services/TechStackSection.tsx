@@ -41,13 +41,13 @@ export default function TechStackSection() {
     >
       <div className="mx-auto max-w-7xl px-6">
         <p
-          className="font-mono text-[11px] tracking-[0.25em] uppercase mb-3"
+          className="font-sans text-[11px] tracking-[0.25em] uppercase mb-3"
           style={{ color: "var(--bb-fern)" }}
         >
           Tech Stack
         </p>
         <h2
-          className="font-mono font-bold mb-12"
+          className="font-sans font-bold mb-12"
           style={{ fontSize: "clamp(22px, 3vw, 36px)", color: "var(--bb-mint)" }}
         >
           Tools We Use in Production
@@ -67,11 +67,11 @@ export default function TechStackSection() {
                 className="h-1.5 w-1.5 shrink-0 rounded-full"
                 style={{ backgroundColor: CATEGORY_COLORS[tech.category] ?? "var(--bb-fern)" }}
               />
-              <span className="font-mono text-sm" style={{ color: "var(--bb-mint)" }}>
+              <span className="font-sans text-sm" style={{ color: "var(--bb-mint)" }}>
                 {tech.name}
               </span>
               <span
-                className="font-mono text-[10px] tracking-widest uppercase"
+                className="font-sans text-[10px] tracking-widest uppercase"
                 style={{ color: "var(--bb-dark-border)" }}
               >
                 {tech.category}

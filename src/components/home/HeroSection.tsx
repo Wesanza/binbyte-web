@@ -28,7 +28,7 @@ export default function HeroSection() {
         </h1>
 
         <p
-          className="mb-10 font-mono text-sm leading-relaxed text-bb-charcoal max-w-lg"
+          className="mb-10 font-sans text-sm leading-relaxed text-bb-charcoal max-w-lg"
         >
           BinByte Engineering designs and ships production-grade software
           platforms for businesses across Africa and beyond — built for the way
@@ -38,14 +38,14 @@ export default function HeroSection() {
         <div className="flex flex-wrap items-center gap-5">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
+            className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
           >
             START A PROJECT
           </Link>
 
           <Link
             href="/products"
-            className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+            className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
             style={{
               color: "var(--bb-forest)",
               textDecoration: "underline",
@@ -63,7 +63,7 @@ export default function HeroSection() {
         </div>
 
         <div
-          className="mt-16 sm:mt-24 font-mono text-xs tracking-widest uppercase"
+          className="mt-16 sm:mt-24 font-sans text-xs tracking-widest uppercase"
           style={{ color: "var(--bb-forest)", opacity: 0.6 }}
         >
           SHIPPING PRODUCTION SOFTWARE ACROSS EAST AFRICA SINCE 2020

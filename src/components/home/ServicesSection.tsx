@@ -126,14 +126,14 @@ export default function ServicesSection() {
                   </div>
 
                   {/* Number */}
-                  <span className="mb-1 font-mono text-[10px] text-bb-dark-bg/25 tracking-widest">
+                  <span className="mb-1 font-sans text-[10px] text-bb-dark-bg/25 tracking-widest">
                     {s.num}
                   </span>
 
                   {/* Title row */}
                   <div className="mb-2 flex items-center gap-2">
                     <h3
-                      className={`font-mono text-sm font-semibold leading-snug transition-colors ${
+                      className={`font-sans text-sm font-semibold leading-snug transition-colors ${
                         s.accent
                           ? "text-bb-amber"
                           : "text-bb-dark-bg group-hover:text-bb-forest"
@@ -142,20 +142,20 @@ export default function ServicesSection() {
                       {s.title}
                     </h3>
                     {s.accent && (
-                      <span className="rounded-full bg-bb-amber/20 px-2 py-0.5 font-mono text-[10px] text-bb-amber border border-bb-amber/30">
+                      <span className="rounded-full bg-bb-amber/20 px-2 py-0.5 font-sans text-[10px] text-bb-amber border border-bb-amber/30">
                         NEW
                       </span>
                     )}
                   </div>
 
                   {/* Description */}
-                  <p className="font-mono text-xs text-bb-dark-bg/55 leading-relaxed">
+                  <p className="font-sans text-xs text-bb-dark-bg/55 leading-relaxed">
                     {s.desc}
                   </p>
 
                   {/* Arrow */}
                   <span
-                    className={`mt-4 self-end font-mono text-xs transition-colors ${
+                    className={`mt-4 self-end font-sans text-xs transition-colors ${
                       s.accent
                         ? "text-bb-amber"
                         : "text-bb-dark-bg/20 group-hover:text-bb-forest"
@@ -172,14 +172,14 @@ export default function ServicesSection() {
           <div className="mt-3 flex items-center justify-between gap-2 py-3 px-2 border-t border-bb-dark-bg/10">
             <div className="flex items-center gap-2">
 
-              <p className="font-mono text-xs text-bb-dark-bg/40 tracking-wide">
+              <p className="font-sans text-xs text-bb-dark-bg/40 tracking-wide">
                 From database schema to paid ads — we own the entire product lifecycle.
               </p>
             </div>
 
             <Link
               href="/services"
-              className="font-mono text-xs font-medium text-bb-forest hover:text-bb-dark-bg transition-colors shrink-0"
+              className="font-sans text-xs font-medium text-bb-forest hover:text-bb-dark-bg transition-colors shrink-0"
             >
               ALL SERVICES →
             </Link>

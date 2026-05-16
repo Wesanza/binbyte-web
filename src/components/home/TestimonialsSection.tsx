@@ -28,11 +28,11 @@ export default function TestimonialsSection() {
             <div className="mb-4">
               <SectionLabel>CLIENT FEEDBACK</SectionLabel>
             </div>
-            <h2 className="font-mono font-bold text-white" style={{ fontSize: 'clamp(28px, 3.5vw, 48px)' }}>
+            <h2 className="font-sans font-bold text-white" style={{ fontSize: 'clamp(28px, 3.5vw, 48px)' }}>
               What Our Clients Say.
             </h2>
           </div>
-          <span className="font-mono text-bb-sage-mid text-sm tracking-wider">
+          <span className="font-sans text-bb-sage-mid text-sm tracking-wider">
             15+ PRODUCTION SYSTEMS SHIPPED
           </span>
         </div>
@@ -43,26 +43,26 @@ export default function TestimonialsSection() {
               <div className="grid grid-cols-[1fr_auto]">
                 {/* Quote + person */}
                 <div className="p-8">
-                  <p className="font-mono text-bb-sage-mid text-[14px] leading-relaxed mb-6 italic">
+                  <p className="font-sans text-bb-sage-mid text-[14px] leading-relaxed mb-6 italic">
                     "{t.quote}"
                   </p>
                   <div className="flex items-center gap-3">
                     <div className="w-8 h-8 rounded-full bg-bb-forest flex items-center justify-center">
-                      <span className="font-mono font-bold text-bb-mint text-xs">
+                      <span className="font-sans font-bold text-bb-mint text-xs">
                         {t.name.charAt(0)}
                       </span>
                     </div>
                     <div>
-                      <div className="font-mono font-semibold text-bb-mint text-sm">{t.name}</div>
-                      <div className="font-mono text-bb-sage-mid text-xs">{t.role}</div>
+                      <div className="font-sans font-semibold text-bb-mint text-sm">{t.name}</div>
+                      <div className="font-sans text-bb-sage-mid text-xs">{t.role}</div>
                     </div>
                   </div>
                 </div>
 
                 {/* Metric panel */}
                 <div className="bg-bb-dark-surface border-l border-bb-dark-border flex flex-col items-center justify-center p-6 min-w-[100px]">
-                  <div className="font-mono font-bold text-bb-mint text-3xl leading-none">{t.metric}</div>
-                  <div className="font-mono text-bb-fern text-[11px] text-center mt-1 tracking-wide">{t.metricLabel}</div>
+                  <div className="font-sans font-bold text-bb-mint text-3xl leading-none">{t.metric}</div>
+                  <div className="font-sans text-bb-fern text-[11px] text-center mt-1 tracking-wide">{t.metricLabel}</div>
                 </div>
               </div>
             </div>

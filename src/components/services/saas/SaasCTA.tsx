@@ -19,7 +19,7 @@ export default function SaasCTA() {
             Let&apos;s Architect Your Platform Together
           </h2>
 
-          <p className="font-mono text-sm text-bb-dark-bg/55 leading-relaxed max-w-lg mb-10">
+          <p className="font-sans text-sm text-bb-dark-bg/55 leading-relaxed max-w-lg mb-10">
             Share your idea and we&apos;ll come back with an architecture proposal, tech stack
             recommendation, and a timeline — before you commit to anything.
           </p>
@@ -27,13 +27,13 @@ export default function SaasCTA() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
+              className="inline-flex items-center justify-center bg-bb-dark-bg text-bb-mint font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full hover:bg-bb-deep-forest transition-colors"
             >
               Start a Conversation
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+              className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
               style={{ color: "var(--bb-forest)", textDecoration: "underline", textUnderlineOffset: "4px" }}
             >
               ← ALL SERVICES

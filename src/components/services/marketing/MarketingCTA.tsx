@@ -19,7 +19,7 @@ export default function MarketingCTA() {
             Ready to grow your African business online?
           </h2>
 
-          <p className="font-mono text-sm text-bb-dark-bg/55 leading-relaxed max-w-lg mb-10">
+          <p className="font-sans text-sm text-bb-dark-bg/55 leading-relaxed max-w-lg mb-10">
             Whether you need a full SEO overhaul, a Google Ads campaign, or an integrated monthly
             retainer — let&apos;s talk about what will actually move the needle for your business.
           </p>
@@ -27,14 +27,14 @@ export default function MarketingCTA() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center font-mono text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full transition-colors hover:opacity-90"
+              className="inline-flex items-center justify-center font-sans text-sm font-medium tracking-wider uppercase px-7 py-3.5 rounded-full transition-colors hover:opacity-90"
               style={{ backgroundColor: "var(--bb-amber)", color: "var(--bb-dark-bg)" }}
             >
               Discuss Your Growth
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide"
+              className="inline-flex items-center gap-2 font-sans text-sm font-semibold tracking-wide"
               style={{ color: "var(--bb-amber)", textDecoration: "underline", textUnderlineOffset: "4px" }}
             >
               ← BACK TO ALL SERVICES
